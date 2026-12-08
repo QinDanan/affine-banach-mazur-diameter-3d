@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "Please cite the paper using the preferred citation below."
+title: "The Affine Banach–Mazur Diameter of Three-Dimensional Convex Bodies Strictly Exceeds 3"
+authors:
+  - family-names: Cao
+    given-names: Sen
+repository-code: "https://github.com/QinDanan/affine-banach-mazur-diameter-3d"
+preferred-citation:
+  type: unpublished
+  title: "The Affine Banach–Mazur Diameter of Three-Dimensional Convex Bodies Strictly Exceeds 3"
+  authors:
+    - family-names: Cao
+      given-names: Sen
+  year: 2026
+  version: v2
+  url: "https://zenodo.org/records/24968253"
+  doi: "10.5281/zenodo.24968253"
