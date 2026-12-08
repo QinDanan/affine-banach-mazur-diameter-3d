@@ -1,0 +1,45 @@
+{
+  "target_problem": "Lassak & Szarek (arXiv:2611.21947, 2026) Problem 8(i), dimension n = 3: diam(C^3) > 3",
+  "status": "PROVED",
+  "environment": {
+    "python_version": "3.11.2",
+    "platform": "Linux-6.12.105+-x86_64-with-glibc2.36",
+    "sympy_version": "1.13.3"
+  },
+  "strict_convexity": {
+    "A_t": "-189*t**5 + 455*t**3/2 - 105*t/2",
+    "B_t": "-63*t**5/2 + 35*t**3/2",
+    "A_at_1": -14,
+    "B_at_1": -14,
+    "strict_convexity_bound": "|eps| < 1/14"
+  },
+  "hessian_and_schur": {
+    "H0_eigenvalues": {
+      "0": 3,
+      "4/3": 3,
+      "3": 2
+    },
+    "rotational_orthogonality_factor": "-3/2",
+    "schur_formula_exact_match": true,
+    "harmonic_zero_variation_example_verified": true
+  },
+  "legendre_identity_and_minimum": {
+    "exact_identity_remainder_mod_S2": 0,
+    "G_lower_bound_on_23_81_to_1_3": "11/27",
+    "global_minimum_Phi_P5": "49/192",
+    "attained_at_u_star": [
+      "sqrt((2+sqrt(2))/4)",
+      "sqrt((2-sqrt(2))/4)",
+      "0"
+    ]
+  },
+  "invariant_harmonic_dims_deg5": {
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1
+  }
+}
